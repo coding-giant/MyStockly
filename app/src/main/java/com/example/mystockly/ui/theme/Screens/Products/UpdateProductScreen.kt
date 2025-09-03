@@ -48,7 +48,7 @@ fun UpdateProductScreen(
         topBar = {
             TopAppBar(
                 title = { Text("Update Product", color = Color.White) },
-                colors = TopAppBarDefaults.topAppBarColors(containerColor = Color(0xFF4CAF50))
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = Color(0xFF6A11CB))
             )
         }
     ) { paddingValues ->

@@ -69,7 +69,7 @@ class AuthViewModel(var navController: NavHostController, var context: Context) 
     fun login(email: String,pass: String){
         mAuth.signInWithEmailAndPassword(email, pass).addOnCompleteListener {
             if (it.isSuccessful ){
-                Toast.makeText(this.context, "Successfully loggined in",
+                Toast.makeText(this.context, "Successfully logged in",
                     Toast.LENGTH_SHORT).show()
                 navController.navigate(ROUTE_HOMESCREEN)
             }else{

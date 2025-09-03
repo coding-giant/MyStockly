@@ -20,6 +20,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.rememberNavController
+import coil.compose.AsyncImage
+import coil.request.ImageRequest
 import com.example.mystockly.Data.AuthViewModel
 import com.example.mystockly.Navigation.ROUTE_REGISTER
 
@@ -55,12 +57,28 @@ fun LoginScreen(navController: NavHostController) {
             ) {
                 // Title
                 Text(
-                    text = "Welcome Back 👋",
+                    text = "Welcome to My Store",
                     fontSize = 28.sp,
                     fontWeight = FontWeight.Bold,
                     color = Color(0xFF2575FC)
                 )
+
+                Spacer(modifier = Modifier.height(12.dp))
+
+                // GIF (Online example, replace if needed)
+                AsyncImage(
+                    model = ImageRequest.Builder(LocalContext.current)
+                        .data("https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif") // Replace with your GIF URL or local path
+                        .crossfade(true)
+                        .build(),
+                    contentDescription = "Welcome GIF",
+                    modifier = Modifier
+                        .height(150.dp)
+                        .fillMaxWidth()
+                )
+
                 Spacer(modifier = Modifier.height(8.dp))
+
                 Text(
                     text = "Login to your account",
                     fontSize = 16.sp,

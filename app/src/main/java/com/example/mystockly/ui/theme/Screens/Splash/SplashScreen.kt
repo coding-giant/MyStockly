@@ -38,7 +38,7 @@ fun SplashScreen(navController: NavHostController) {
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(Color.Red),
+            .background(Color.Blue),
         contentAlignment = Alignment.Center
     ) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
@@ -50,15 +50,15 @@ fun SplashScreen(navController: NavHostController) {
             Spacer(modifier = Modifier.height(16.dp))
             Text(
                 text = "Stockly",
-                fontSize = 28.sp,
+                fontSize = 32.sp,
                 fontWeight = FontWeight.Bold,
-                color = Color.Black
+                color = Color.Yellow
             )
             Spacer(modifier = Modifier.height(8.dp))
             Text(
                 text = "Smart Inventory System",
-                fontSize = 16.sp,
-                color = MaterialTheme.colorScheme.onBackground
+                fontSize = 20.sp,
+                color = Color.White
             )
         }
     }

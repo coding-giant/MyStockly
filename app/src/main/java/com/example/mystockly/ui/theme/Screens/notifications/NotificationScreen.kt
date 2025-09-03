@@ -14,6 +14,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -30,7 +31,8 @@ fun NotificationScreen(navController: NavHostController) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("About MyStockly", fontWeight = FontWeight.Bold) },
+                title = { Text("About MyStockly", fontFamily = FontFamily.SansSerif, fontWeight = FontWeight.Bold, color = Color.White) },
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = Color(0xFF6536CE)),
                 navigationIcon = {
                     IconButton(onClick = { navController.navigate(ROUTE_HOMESCREEN) }) {
                         Icon(
@@ -39,6 +41,7 @@ fun NotificationScreen(navController: NavHostController) {
                         )
                     }
                 }
+
             )
         }
     ) { paddingValues ->

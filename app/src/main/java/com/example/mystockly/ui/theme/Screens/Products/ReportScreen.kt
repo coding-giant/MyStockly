@@ -61,7 +61,7 @@ fun ReportScreen(navController: NavHostController) {
                     Text("Summary", style = MaterialTheme.typography.titleMedium)
                     Spacer(modifier = Modifier.height(8.dp))
                     Text("Total Items Sold: $totalItems")
-                    Text("Total Revenue: $${totalRevenue}")
+                    Text("Total Revenue: Ksh${totalRevenue}")
                 }
             }
 
@@ -77,8 +77,8 @@ fun ReportScreen(navController: NavHostController) {
                         Column(modifier = Modifier.padding(16.dp)) {
                             Text("Product: ${sale.productName}")
                             Text("Quantity: ${sale.quantity}")
-                            Text("Price: $${sale.price}")
-                            Text("Revenue: $${(sale.quantity.toIntOrNull() ?: 0) * (sale.price.toIntOrNull() ?: 0)}")
+                            Text("Price: Ksh${sale.price}")
+                            Text("Revenue: Ksh${(sale.quantity.toIntOrNull() ?: 0) * (sale.price.toIntOrNull() ?: 0)}")
                             Text("Date: ${sale.date}")
                         }
                     }
