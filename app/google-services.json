@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "889140423114",
+    "project_id": "mystockly",
+    "storage_bucket": "mystockly.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889140423114:android:e43578c221024851448733",
+        "android_client_info": {
+          "package_name": "com.example.mystockly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA64zC4gHq6mZkIHMLYU7917Q3A0U5dHSg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
