@@ -148,10 +148,14 @@ fun AddProductScreen(navController: NavHostController) {
                     onValueChange = { }, // Prevent manual typing
                     readOnly = true,
                     label = { Text("Product Name") },
+                    trailingIcon = {
+                        ExposedDropdownMenuDefaults.TrailingIcon(expanded = expanded)
+                    },
                     modifier = Modifier
                         .menuAnchor()
                         .fillMaxWidth()
                 )
+
                 ExposedDropdownMenu(
                     expanded = expanded,
                     onDismissRequest = { expanded = false }
@@ -167,6 +171,7 @@ fun AddProductScreen(navController: NavHostController) {
                     }
                 }
             }
+
 
             Spacer(modifier = Modifier.height(12.dp))
 
